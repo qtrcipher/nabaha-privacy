@@ -31,4 +31,4 @@ GitHub Pages: source = `main` branch, `/` (root).
 
 ---
 
-© 2026 Hamam A. Alabdulla
+© 2026 Hamam Alabdulla
